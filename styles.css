@@ -1,0 +1,38 @@
+*{
+    margin-left: 20px;
+}
+h1{
+    color: #112D4E;
+}
+
+h2{
+    color: #3F72AF;
+}
+
+h3{
+    color: #70a5e6;
+}
+
+body{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color: #DBE2EF;
+}
+
+ul, p{
+    color: #112D4E;
+    width: 50%;
+}
+
+img{
+    width: 50%;
+    /* margin-left: 20px; */
+    margin-left: 20px;
+    height: auto;
+    border-radius: 20px;
+    outline: 5px double #112D4E;
+}
+
+span, a{
+    margin-left: auto !important; 
+    color: #3F72AF;
+}
